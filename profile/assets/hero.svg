@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title description">
+  <title id="title">AZJ — We build our own apps</title>
+  <desc id="description">A dark technical drawing with the AZJ brand mark, an Australian software company label, and outlines of Apple devices.</desc>
+
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#2F2D29" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accentGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5558FF"/>
+      <stop offset="1" stop-color="#2427E8"/>
+    </linearGradient>
+    <clipPath id="round">
+      <rect width="1280" height="460" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1280" height="460" fill="#161513"/>
+    <rect width="1280" height="460" fill="url(#grid)" opacity=".6"/>
+    <circle cx="1120" cy="44" r="310" fill="#2427E8" opacity=".09"/>
+
+    <g transform="translate(58 48)">
+      <rect width="58" height="58" rx="14" fill="url(#accentGlow)"/>
+      <path
+        d="M210 -12Q163 -12 127.5 4Q92 20 67 47Q42 74 29.5 110Q17 146 17 187Q17 247 46 297Q75 347 139 382Q107 424 90.5 459.5Q74 495 74 536Q74 574 88.5 606Q103 638 128.5 661Q154 684 189 697Q224 710 265 710Q301 710 331 700Q361 690 384.5 673.5Q408 657 424 635.5Q440 614 448 591L357 543Q346 575 321.5 593.5Q297 612 265 612Q230 612 209 591Q188 570 188 538L188 532Q188 517 192 504Q196 491 205.5 475Q215 459 230 439Q245 419 268 391L334 307L390 229L396 229Q399 247 401 268Q403 289 404.5 311.5Q406 334 406.5 355.5Q407 377 407 396L574 396L574 299L503 299Q497 262 488.5 227.5Q480 193 463 154L591 0L452 0L370 99L363 99Q354 48 313.5 18Q273 -12 210 -12ZM242 89Q271 89 295 100Q319 111 334 137L192 315Q160 289 149 259.5Q138 230 138 197L138 192Q138 142 166 115.5Q194 89 242 89Z"
+        transform="translate(11.4 48.7) scale(.058 -.058)"
+        fill="#FFFFFF"
+      />
+      <text x="78" y="24" fill="#F2F1EC" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="22" font-weight="750" letter-spacing=".4">AZJ</text>
+      <text x="78" y="47" fill="#8F8C83" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11" letter-spacing="1.4">AUSTRALIAN SOFTWARE COMPANY</text>
+    </g>
+
+    <g transform="translate(58 163)">
+      <text fill="#EEEDE8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="62" font-weight="800" letter-spacing="-2">
+        <tspan x="0" y="0">WE BUILD OUR</tspan>
+        <tspan x="0" y="68">OWN APPS.</tspan>
+      </text>
+      <rect x="0" y="112" width="46" height="3" rx="1.5" fill="#2427E8"/>
+      <text x="62" y="118" fill="#AAA79E" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" letter-spacing="1.5">NATIVE APPS · LOCAL-FIRST TOOLS · OPEN SOURCE</text>
+    </g>
+
+    <g transform="translate(786 60)" fill="none" stroke-linejoin="round">
+      <rect x="0" y="68" width="250" height="164" rx="13" stroke="#EEEDE8" stroke-width="2"/>
+      <rect x="13" y="81" width="224" height="137" rx="4" stroke="#4D4A44" stroke-width="1"/>
+      <path d="M-24 247H274L251 263H-1Z" stroke="#EEEDE8" stroke-width="2"/>
+      <path d="M112 247H144" stroke="#2427E8" stroke-width="3"/>
+
+      <rect x="280" y="0" width="136" height="263" rx="22" stroke="#EEEDE8" stroke-width="2"/>
+      <rect x="292" y="18" width="112" height="226" rx="14" stroke="#4D4A44" stroke-width="1"/>
+      <path d="M328 10H368" stroke="#2427E8" stroke-width="3" stroke-linecap="round"/>
+
+      <g stroke="#2427E8" stroke-width="1.4">
+        <path d="M-34 68H-15M-25 58V77"/>
+        <path d="M431 0H450M441-10V9"/>
+        <path d="M-34 263H-15M-25 253V272"/>
+        <path d="M431 263H450M441 253V272"/>
+      </g>
+
+      <g stroke="#5D5A53" stroke-width="1" stroke-dasharray="4 5">
+        <path d="M-10 40H416"/>
+        <path d="M-10 291H416"/>
+        <path d="M252 0V278"/>
+      </g>
+
+      <g fill="#7E7A72" stroke="none" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" letter-spacing="1">
+        <text x="0" y="32">DESKTOP / RESPONSIVE</text>
+        <text x="280" y="288">MOBILE / NATIVE</text>
+        <text x="-3" y="314">DESIGNED · SHIPPED · SUPPORTED HERE</text>
+      </g>
+
+      <g transform="translate(91 119)">
+        <rect width="68" height="68" rx="16" fill="#2427E8" stroke="none"/>
+        <path
+          d="M210 -12Q163 -12 127.5 4Q92 20 67 47Q42 74 29.5 110Q17 146 17 187Q17 247 46 297Q75 347 139 382Q107 424 90.5 459.5Q74 495 74 536Q74 574 88.5 606Q103 638 128.5 661Q154 684 189 697Q224 710 265 710Q301 710 331 700Q361 690 384.5 673.5Q408 657 424 635.5Q440 614 448 591L357 543Q346 575 321.5 593.5Q297 612 265 612Q230 612 209 591Q188 570 188 538L188 532Q188 517 192 504Q196 491 205.5 475Q215 459 230 439Q245 419 268 391L334 307L390 229L396 229Q399 247 401 268Q403 289 404.5 311.5Q406 334 406.5 355.5Q407 377 407 396L574 396L574 299L503 299Q497 262 488.5 227.5Q480 193 463 154L591 0L452 0L370 99L363 99Q354 48 313.5 18Q273 -12 210 -12ZM242 89Q271 89 295 100Q319 111 334 137L192 315Q160 289 149 259.5Q138 230 138 197L138 192Q138 142 166 115.5Q194 89 242 89Z"
+          transform="translate(13.3 57.1) scale(.068 -.068)"
+          fill="#FFFFFF"
+          stroke="none"
+        />
+      </g>
+
+      <circle cx="348" cy="111" r="24" fill="#2427E8" stroke="none"/>
+      <path d="M337 111L345 119L360 101" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <text x="58" y="420" fill="#6F6C65" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" letter-spacing="1.5">AZ &amp; J PTY LTD · PAKENHAM, VICTORIA · SHIPPING SINCE 2020</text>
+    <text x="1222" y="420" fill="#6F6C65" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10" letter-spacing="1.5">AZJ—2026</text>
+  </g>
+</svg>
