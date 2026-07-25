@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: AZJ Group product support
+    url: https://azjgroup.com.au/support
+    about: Get private help with an AZJ Group app or product.
+  - name: Report a security vulnerability
+    url: https://github.com/azjgroup/.github/blob/main/SECURITY.md
+    about: Follow the private security reporting process instead of opening an issue.
